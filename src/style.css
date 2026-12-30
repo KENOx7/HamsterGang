@@ -223,6 +223,38 @@ legend { padding: 0; margin-bottom: 0.35rem; font-weight: 700; }
 .contacts h2 { font-size: 2rem; }
 .contacts a { color: var(--yellow); font-weight: 700; }
 
+/* ---- press kit */
+.press-link { color: var(--yellow); font-weight: 750; text-underline-offset: 0.2em; }
+.press-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 6vw, 6rem); align-items: start; }
+.press-top { padding-block: clamp(6.5rem, 11vw, 9.5rem) clamp(3rem, 6vw, 5rem); background: var(--dusk); color: #fff; }
+.press-top .press-split { align-items: center; }
+.press-top p { max-width: 32rem; margin-block: 1rem 1.6rem; }
+.press-studio { padding-block: clamp(3.5rem, 7vw, 6rem); background: #fff; border-top: var(--line); }
+.press-logos { padding-block: clamp(3.5rem, 7vw, 6rem); background: var(--lilac); border-top: var(--line); }
+.press-game { padding-block: clamp(3.5rem, 7vw, 6rem); background: var(--mint); border-top: var(--line); }
+.facts { margin: clamp(1.4rem, 3vw, 2.2rem) 0 0; }
+.facts div { display: grid; grid-template-columns: minmax(7rem, 2fr) 5fr; gap: 1rem; padding-block: 0.7rem; border-top: 3px solid var(--ink); }
+.facts dt { font-weight: 750; }
+.facts dd { margin: 0; overflow-wrap: anywhere; }
+.facts a, .press-team a { color: inherit; font-weight: 700; text-underline-offset: 0.2em; }
+.press-split h3 { font-size: 1.3rem; font-weight: 800; line-height: 1.25; margin-bottom: 0.4rem; }
+.copy { margin-bottom: 2rem; }
+.copy-button { margin-top: 0.8rem; padding: 0.55rem 1rem; border: 3px solid var(--ink); border-radius: 2rem; background: transparent; font-weight: 700; font-size: 1rem; cursor: pointer; }
+.copy-button:hover { background: var(--yellow); }
+.files { display: grid; gap: clamp(1rem, 2vw, 1.8rem); margin-top: clamp(1.8rem, 3.6vw, 3rem); }
+.files a { display: block; color: inherit; font-weight: 700; text-decoration: none; }
+.files img { width: 100%; border: var(--line); border-radius: 1.3rem; }
+.files span { display: block; margin-top: 0.6rem; text-decoration: underline; text-underline-offset: 0.2em; }
+.files small { font-size: 0.85em; font-weight: 600; }
+.files a:hover img { background-color: var(--yellow); outline: 4px solid var(--yellow); }
+.files-shots { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.files-shots img { aspect-ratio: 16 / 9; object-fit: cover; background: #000; }
+.files-logos { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.files-logos img { aspect-ratio: 16 / 10; object-fit: contain; padding: 7%; background: var(--dusk); }
+.files-gang { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.files-gang img { aspect-ratio: 1; object-fit: contain; padding: 6% 6% 0; background: #fff; }
+.press-use { max-width: 44rem; margin-top: clamp(2rem, 4vw, 3rem); font-weight: 650; }
+
 /* ---- game page footer */
 .foot { padding-block: clamp(3rem, 6vw, 5rem); background: var(--dusk); color: #fff; border-top: var(--line); }
 .footer-grid { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2rem; }
@@ -269,7 +301,10 @@ legend { padding: 0; margin-bottom: 0.35rem; font-weight: 700; }
   .lineup { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: none; padding-top: 6rem; }
   .crew:nth-child(n+3) .member { margin-top: 5.5rem; }
   .plate { flex-direction: column; justify-content: start; gap: 0.5rem; padding-inline: 0.3rem; text-align: center; }
-  .jams-head, .jams-list, .jam-placed { grid-template-columns: minmax(0, 1fr); }
+  .files-shots, .files-gang { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .files-logos { grid-template-columns: minmax(0, 1fr); }
+  .press-top img { max-width: 20rem; }
+  .jams-head, .jams-list, .jam-placed, .press-split { grid-template-columns: minmax(0, 1fr); }
   .jam-placed { gap: 0; }
   .bubble { font-size: 1.05rem; padding: 0.55rem 0.8rem; }
 }

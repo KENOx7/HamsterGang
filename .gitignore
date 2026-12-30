@@ -6,3 +6,5 @@ dist/
 /index.html
 /*/index.html
 /*/*/index.html
+# written by scripts/press-zip.mjs
+/public/press/*.zip

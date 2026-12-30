@@ -62,5 +62,52 @@
   "jamPlay": "Download on itch.io",
   "jamTrailer": "Watch the trailer",
   "jamAll": "Our itch.io page",
-  "jamTheme": "Theme: “{t}”"
+  "jamTheme": "Theme: “{t}”",
+  "press": {
+    "title": "Press kit | HamsterGang",
+    "description": "HamsterGang press kit: logos, game screenshots and short facts about the studio and its games.",
+    "link": "Press kit",
+    "navLogos": "Logos",
+    "navShots": "Screenshots",
+    "intro": "Logos, screenshots and text for writing about our studio and our games.",
+    "all": "Download everything (ZIP, {mb} MB)",
+    "copy": "Copy text",
+    "copied": "Copied",
+    "facts": [
+      [
+        "Studio",
+        "HamsterGang, independent game studio"
+      ],
+      [
+        "Based in",
+        "Baku, Azerbaijan"
+      ],
+      [
+        "Team",
+        "4 people"
+      ]
+    ],
+    "inDev": "In development",
+    "jamGames": "Jam games",
+    "results": "Results",
+    "programs": [
+      "Gamepons Compass IV game incubation program"
+    ],
+    "site": "Website",
+    "about": "About the game",
+    "shortTitle": "In one sentence",
+    "short": "HamsterGang is a four-person independent studio from Baku that makes games out of local culture and everyday life.",
+    "longTitle": "About the studio",
+    "long": "HamsterGang is a four-person independent game studio from Baku. The team came together by making games at hackathons and game jams. The studio takes its ideas from local culture and everyday life and makes simple, hands-on games. It is now working on Old City Doner, a doner shop simulator set in Baku's Old City.",
+    "team": "Team",
+    "logosTitle": "Logos and hamsters",
+    "logosText": "All of them have a transparent background. Please keep the colours and proportions as they are.",
+    "hamsters": {
+      "mint": "Mint hamster",
+      "yellow": "Yellow hamster",
+      "lilac": "Lilac hamster",
+      "black": "Black hamster"
+    },
+    "use": "You can use these files in articles, videos and event materials about HamsterGang and its games."
+  }
 }

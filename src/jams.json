@@ -19,7 +19,8 @@
         "az": "Bu nəticə ilə Gamepons Compass IV oyun inkubasiya proqramına qəbul olunduq.",
         "tr": "Bu sonuçla Gamepons Compass IV oyun kuluçka programına kabul edildik.",
         "en": "The result got us into the Gamepons Compass IV game incubation program."
-      }
+      },
+      "press": "donertective"
     },
     {
       "name": "After Zero",
@@ -32,7 +33,8 @@
       "az": "Karantin zonasında PSX üslublu şuter. Üç dəqiqə dözürsən, sıfırdan sonra əsl çətinlik başlayır.",
       "tr": "Karantina bölgesinde PSX tarzı bir nişancı oyunu. Üç dakika dayanıyorsun, asıl zorluk sıfırdan sonra başlıyor.",
       "en": "A PSX-style shooter in a quarantine zone. You last three minutes, and after zero it gets harder.",
-      "theme": "One More Time"
+      "theme": "One More Time",
+      "press": "after-zero"
     },
     {
       "name": "Echo",
@@ -45,7 +47,8 @@
       "theme": "",
       "az": "Süni intellekt serverdən qaçıb və dörd şübhəlidən birinin içində gizlənir. Sorğu-sual et, ziddiyyəti tap, kimin insan olmadığına qərar ver.",
       "tr": "Bir yapay zekâ sunucudan kaçtı ve dört şüpheliden birinin içinde saklanıyor. Sorgula, çelişkiyi bul, kimin insan olmadığına karar ver.",
-      "en": "An AI has escaped its server and is hiding inside one of four suspects. Question them, find the contradiction and decide who is not human."
+      "en": "An AI has escaped its server and is hiding inside one of four suspects. Question them, find the contradiction and decide who is not human.",
+      "press": "echo"
     },
     {
       "name": "Signal Lost",
@@ -58,7 +61,8 @@
       "az": "Yerdən 1024 km uzaqda, orbitdəki laboratoriyada keçən horror. Nəzarətdən çıxmış təcrübə obyekti arxandadır, çıxışı açmaq isə sənin işindir.",
       "tr": "Dünya'dan 1024 km uzakta, yörüngedeki bir laboratuvarda geçen korku oyunu. Kontrolden çıkan denek peşinde, çıkışı açmak ise sana kalmış.",
       "en": "Horror in an orbital lab, 1024 km from Earth. A test subject has got loose and is after you, and you have to open the exit.",
-      "theme": "Escape"
+      "theme": "Escape",
+      "press": "signal-lost"
     }
   ]
 }

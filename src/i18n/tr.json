@@ -62,5 +62,52 @@
   "jamPlay": "itch.io'dan indir",
   "jamTrailer": "Fragmanı izle",
   "jamAll": "itch.io sayfamız",
-  "jamTheme": "Tema: “{t}”"
+  "jamTheme": "Tema: “{t}”",
+  "press": {
+    "title": "Press kit | HamsterGang",
+    "description": "HamsterGang press kit: logolar, oyun görüntüleri, stüdyo ve oyunlar hakkında kısa bilgi.",
+    "link": "Press kit",
+    "navLogos": "Logolar",
+    "navShots": "Görüntüler",
+    "intro": "Stüdyomuz ve oyunlarımız hakkında yazmak için gereken logolar, görüntüler ve metinler.",
+    "all": "Hepsini indir (ZIP, {mb} MB)",
+    "copy": "Metni kopyala",
+    "copied": "Kopyalandı",
+    "facts": [
+      [
+        "Stüdyo",
+        "HamsterGang, bağımsız oyun stüdyosu"
+      ],
+      [
+        "Yer",
+        "Bakü, Azerbaycan"
+      ],
+      [
+        "Ekip",
+        "4 kişi"
+      ]
+    ],
+    "inDev": "Geliştirilen oyun",
+    "jamGames": "Jam oyunları",
+    "results": "Sonuçlar",
+    "programs": [
+      "Gamepons Compass IV oyun kuluçka programı"
+    ],
+    "site": "Site",
+    "about": "Oyun hakkında",
+    "shortTitle": "Tek cümleyle",
+    "short": "HamsterGang, yerel kültürden ve gündelik hayattan oyunlar yapan, Bakülü dört kişilik bağımsız bir stüdyo.",
+    "longTitle": "Stüdyo hakkında",
+    "long": "HamsterGang, Bakü'den dört kişilik bağımsız bir oyun stüdyosu. Ekip, hackathonlarda ve game jam'lerde birlikte oyun yapa yapa kuruldu. Stüdyo yerel kültürden ve gündelik hayattan ilham alıyor, sade ve elle hissedilen oyunlar yapıyor. Şu anda İçerişehir'de geçen dönerci simülatörü Old City Doner üzerinde çalışıyor.",
+    "team": "Ekip",
+    "logosTitle": "Logolar ve hamsterlar",
+    "logosText": "Hepsinin arka planı şeffaf. Rengini ve oranını değiştirmeden kullan.",
+    "hamsters": {
+      "mint": "Yeşil hamster",
+      "yellow": "Sarı hamster",
+      "lilac": "Mor hamster",
+      "black": "Siyah hamster"
+    },
+    "use": "Bu dosyaları HamsterGang ve oyunları hakkındaki haber, video ve etkinlik materyallerinde kullanabilirsin."
+  }
 }

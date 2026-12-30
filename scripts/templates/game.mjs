@@ -1,4 +1,4 @@
-import { layout, scenery, langNav, contacts, esc } from './layout.mjs';
+import { layout, foot, scenery, esc } from './layout.mjs';
 
 /** Every game gets a hero, its own optional sections (src/games/<slug>/sections.mjs) and screenshots. */
 export function renderGame(t, all, config, g, sections) {
@@ -7,7 +7,7 @@ export function renderGame(t, all, config, g, sections) {
     t, all, config, sub: g.slug + '/', title: s.title, description: s.summary, image: g.ogImage, preload: g.logo.src,
     entry: sections ? `/src/games/${g.slug}/main.js` : '/src/common.js',
     links: [...(sections?.links(s) ?? []), ['#shots', s.navShots], ...(sections?.linksAfter?.(s) ?? [])],
-    strings: { lang: t.lang, path: `${t.path}${g.slug}/`, ...s },
+    strings: { lang: t.lang, path: `${t.path}${g.slug}/`, ...s, press: undefined },
     body: `<main id="main">
 <section class="hero hero-game">
   ${scenery(sections?.building ?? '/img/city-studio.webp')}
@@ -27,11 +27,6 @@ ${sections?.before(s, esc) ?? ''}
 </section>
 ${sections?.after(s, esc) ?? ''}
 </main>
-<footer class="foot">
-  <div class="wrap footer-grid">
-    <a class="foot-home" href="${t.path}#games"><img src="/img/logo.svg" alt="HamsterGang" width="1263" height="800" loading="lazy"><span>${esc(t.backToStudio)}</span></a>
-    <div>${contacts(t, config)}${langNav(t, all, g.slug + '/', 'langs langs-footer')}<p>${esc(t.footer)}</p></div>
-  </div>
-</footer>`,
+${foot(t, all, config, g.slug + '/', t.path + '#games', t.backToStudio)}`,
   });
 }

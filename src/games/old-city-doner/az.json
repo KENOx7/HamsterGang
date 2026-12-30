@@ -82,5 +82,40 @@
   "recipeShare": "Paylaş",
   "recipeOnlyMeat": "Ancaq ət. Hörmət.",
   "recipeFillings": "İçlik",
-  "recipeCanvas": "Resept kartının görünüşü"
+  "recipeCanvas": "Resept kartının görünüşü",
+  "press": {
+    "facts": [
+      [
+        "Janr",
+        "Birinci şəxsdən bişirmə və köşk idarəetməsi simulyatoru"
+      ],
+      [
+        "Məkan",
+        "İçərişəhər, Bakı"
+      ],
+      [
+        "Platforma",
+        "PC (Windows)"
+      ],
+      [
+        "Mühərrik",
+        "Unity 6"
+      ],
+      [
+        "Oyunun dili",
+        "Azərbaycan dili"
+      ],
+      [
+        "Status",
+        "İnkişafdadır"
+      ]
+    ],
+    "text": "Old City Doner İçərişəhərdə kiçik bir dönər köşkünü idarə etdiyin birinci şəxsdən simulyatordur. Ərzağı alırsan, əti şişə düzürsən, dönəri kəsib sifarişə uyğun yığırsan, tosterdə qızardıb bükürsən. Qiyməti də özün qoyursan. Düzgün və vaxtında verilən sifariş bəxşiş gətirir, səhv sifariş isə reputasiyanı salır. Axşam qazancınla köşkü böyüdürsən.",
+    "shots": {
+      "kiosk": "Köşk",
+      "counter": "Köşkün içi",
+      "square": "Meydan və qala divarı",
+      "park": "Park"
+    }
+  }
 }

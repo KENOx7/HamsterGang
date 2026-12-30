@@ -1,4 +1,4 @@
-import { layout, scenery, langNav, contacts, esc } from './layout.mjs';
+import { layout, scenery, langNav, contacts, pressLink, esc } from './layout.mjs';
 
 export function renderHome(t, all, config, games, jams) {
   const card = (g, i) => {
@@ -85,6 +85,7 @@ export function renderHome(t, all, config, games, jams) {
     <div class="pit-side">
       ${contacts(t, config)}
       ${langNav(t, all, '', 'langs langs-footer')}
+      <p>${pressLink(t)}</p>
       <p>${esc(t.footer)}</p>
     </div>
   </div>

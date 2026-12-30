@@ -82,5 +82,40 @@
   "recipeShare": "Share",
   "recipeOnlyMeat": "Just meat. Respect.",
   "recipeFillings": "Fillings",
-  "recipeCanvas": "Preview of the recipe card"
+  "recipeCanvas": "Preview of the recipe card",
+  "press": {
+    "facts": [
+      [
+        "Genre",
+        "First-person cooking and shop management simulator"
+      ],
+      [
+        "Setting",
+        "Old City (Icherisheher), Baku"
+      ],
+      [
+        "Platform",
+        "PC (Windows)"
+      ],
+      [
+        "Engine",
+        "Unity 6"
+      ],
+      [
+        "Game language",
+        "Azerbaijani"
+      ],
+      [
+        "Status",
+        "In development"
+      ]
+    ],
+    "text": "Old City Doner is a first-person simulator about running a small doner shop in Baku's Old City. You buy supplies, load the spit, carve the meat, build each order, then toast and wrap it. You also set the price. A correct order on time brings a tip, and a wrong one hurts your reputation. In the evening you spend what you earned on a better shop.",
+    "shots": {
+      "kiosk": "The shop",
+      "counter": "Behind the counter",
+      "square": "The square and the city wall",
+      "park": "The park"
+    }
+  }
 }

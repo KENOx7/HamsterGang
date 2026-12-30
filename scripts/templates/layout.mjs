@@ -52,6 +52,15 @@ ${body}
 `;
 }
 
+export const foot = (t, all, config, sub, href, label) => `<footer class="foot">
+  <div class="wrap footer-grid">
+    <a class="foot-home" href="${href}"><img src="/img/logo.svg" alt="HamsterGang" width="1263" height="800" loading="lazy"><span>${esc(label)}</span></a>
+    <div>${contacts(t, config)}${langNav(t, all, sub, 'langs langs-footer')}${sub === 'press/' ? '' : `<p>${pressLink(t)}</p>`}<p>${esc(t.footer)}</p></div>
+  </div>
+</footer>`;
+
+export const pressLink = (t) => `<a class="press-link" href="${t.path}press/">${esc(t.press.link)}</a>`;
+
 export const scenery = (building) => `<div class="hero-scenery" aria-hidden="true">
     <div class="moon"></div>
     <img class="layer skyline" src="/img/city-skyline.webp" alt="" width="1536" height="445">

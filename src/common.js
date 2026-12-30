@@ -15,14 +15,14 @@ const bar = document.querySelector('.bar'), hero = document.querySelector('.hero
 let lastY = scrollY;
 const listeners = [];
 export const onHeroScroll = (fn) => { listeners.push(fn); fn(progress()); };
-const progress = () => (reduced ? 0 : Math.min(1, Math.max(0, scrollY / hero.offsetHeight)));
+const progress = () => (reduced || !hero ? 0 : Math.min(1, Math.max(0, scrollY / hero.offsetHeight)));
 const onScroll = () => {
   if (Math.abs(scrollY - lastY) > 6) { bar.classList.toggle('away', scrollY > lastY && scrollY > innerHeight * 0.5); lastY = scrollY; }
-  hero.style.setProperty('--p', progress().toFixed(4));
+  hero?.style.setProperty('--p', progress().toFixed(4));
   listeners.forEach((fn) => fn(progress()));
 };
 addEventListener('scroll', onScroll, { passive: true });
 onScroll();
-if (!reduced && matchMedia('(pointer: fine)').matches) {
+if (hero && !reduced && matchMedia('(pointer: fine)').matches) {
   addEventListener('pointermove', (e) => { if (scrollY < innerHeight) hero.style.setProperty('--mx', (e.clientX / innerWidth - 0.5).toFixed(3)); }, { passive: true });
 }

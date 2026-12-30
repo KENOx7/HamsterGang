@@ -62,5 +62,52 @@
   "jamPlay": "itch.io-dan yüklə",
   "jamTrailer": "Treylerə bax",
   "jamAll": "itch.io səhifəmiz",
-  "jamTheme": "Mövzu: “{t}”"
+  "jamTheme": "Mövzu: “{t}”",
+  "press": {
+    "title": "Press kit | HamsterGang",
+    "description": "HamsterGang press kit: loqolar, oyun kadrları, studiya və oyunlar haqqında qısa məlumat.",
+    "link": "Press kit",
+    "navLogos": "Loqolar",
+    "navShots": "Kadrlar",
+    "intro": "Studiyamız və oyunlarımız haqqında yazmaq üçün lazım olan loqolar, kadrlar və mətnlər.",
+    "all": "Hamısını yüklə (ZIP, {mb} MB)",
+    "copy": "Mətni kopyala",
+    "copied": "Kopyalandı",
+    "facts": [
+      [
+        "Studiya",
+        "HamsterGang, müstəqil oyun studiyası"
+      ],
+      [
+        "Yer",
+        "Bakı, Azərbaycan"
+      ],
+      [
+        "Komanda",
+        "4 nəfər"
+      ]
+    ],
+    "inDev": "Hazırlanan oyun",
+    "jamGames": "Jam oyunları",
+    "results": "Nəticələr",
+    "programs": [
+      "Gamepons Compass IV oyun inkubasiya proqramı"
+    ],
+    "site": "Sayt",
+    "about": "Oyun haqqında",
+    "shortTitle": "Bir cümlə ilə",
+    "short": "HamsterGang yerli mədəniyyətdən və gündəlik həyatdan oyunlar düzəldən, Bakıdan dörd nəfərlik müstəqil studiyadır.",
+    "longTitle": "Studiya haqqında",
+    "long": "HamsterGang Bakıdan dörd nəfərlik müstəqil oyun studiyasıdır. Komanda hakaton və game jam-larda birlikdə oyun düzəldə-düzəldə formalaşıb. Studiya yerli mədəniyyətdən və gündəlik həyatdan ilhamlanır, sadə və əl ilə hiss olunan oyunlar düzəldir. Hazırda İçərişəhərdə dönər köşkü simulyatoru olan Old City Doner üzərində işləyir.",
+    "team": "Komanda",
+    "logosTitle": "Loqolar və hamsterlər",
+    "logosText": "Hamısının fonu şəffafdır. Rəngini və nisbətini dəyişmədən istifadə et.",
+    "hamsters": {
+      "mint": "Yaşıl hamster",
+      "yellow": "Sarı hamster",
+      "lilac": "Bənövşəyi hamster",
+      "black": "Qara hamster"
+    },
+    "use": "Bu faylları HamsterGang və oyunları haqqında xəbər, video və tədbir materiallarında istifadə etmək olar."
+  }
 }

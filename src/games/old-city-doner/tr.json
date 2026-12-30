@@ -82,5 +82,40 @@
   "recipeShare": "Paylaş",
   "recipeOnlyMeat": "Sadece et. Saygılar.",
   "recipeFillings": "Malzemeler",
-  "recipeCanvas": "Tarif kartının görünümü"
+  "recipeCanvas": "Tarif kartının görünümü",
+  "press": {
+    "facts": [
+      [
+        "Tür",
+        "Birinci şahıs yemek yapma ve dükkân yönetimi simülatörü"
+      ],
+      [
+        "Mekân",
+        "İçerişehir, Bakü"
+      ],
+      [
+        "Platform",
+        "PC (Windows)"
+      ],
+      [
+        "Motor",
+        "Unity 6"
+      ],
+      [
+        "Oyunun dili",
+        "Azerbaycan Türkçesi"
+      ],
+      [
+        "Durum",
+        "Geliştiriliyor"
+      ]
+    ],
+    "text": "Old City Doner, Bakü'nün İçerişehir semtinde küçük bir dönerci dükkânını yönettiğin birinci şahıs bir simülatör. Malzemeyi alıyor, eti şişe diziyor, döneri kesip siparişe göre hazırlıyor, tostta kızartıp sarıyorsun. Fiyatı da sen koyuyorsun. Doğru ve zamanında verilen sipariş bahşiş getiriyor, yanlış sipariş itibarını düşürüyor. Akşam kazancınla dükkânı büyütüyorsun.",
+    "shots": {
+      "kiosk": "Dükkân",
+      "counter": "Dükkânın içi",
+      "square": "Meydan ve kale duvarı",
+      "park": "Park"
+    }
+  }
 }
