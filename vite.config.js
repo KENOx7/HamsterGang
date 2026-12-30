@@ -10,7 +10,7 @@ export default defineConfig({
     name: 'language-pages',
     configureServer(server) {
       server.watcher.on('change', async (file) => {
-        if (/i18n|templates|sections\.mjs|games.*\.json|site\.config\.json/.test(file)) {
+        if (/i18n|templates|sections\.mjs|games.*\.json|site\.config\.json|jams\.json/.test(file)) {
           try { await writePages(); server.ws.send({ type: 'full-reload' }); } catch (error) { server.config.logger.error(`Pages not written: ${error.stack}`); }
         }
       });

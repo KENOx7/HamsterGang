@@ -26,8 +26,8 @@
   "studioHint": "Bir hamster seç, nə düşündüyünü desin.",
   "gang": {
     "mint": [
-      "Yaşıl hamster əlində qrafik planşet tutub",
-      "Bu rəng düz rəngdir. Dəyişmirəm."
+      "Yaşıl hamster masaüstü kompüterdə kod yazır",
+      "Dünən işləyirdi."
     ],
     "yellow": [
       "Sarı hamster noutbukda kod yazır",
@@ -38,8 +38,8 @@
       "Oynamıram, test edirəm."
     ],
     "black": [
-      "Qara hamster əlində qəhvə fincanı tutub",
-      "Nə vaxt çıxır? Soruşma."
+      "Qara hamster əlində qrafik planşet tutub",
+      "Bu rəng düz rəngdir. Dəyişmirəm."
     ]
   },
   "pitTitle": "Fasilə",
@@ -49,5 +49,18 @@
   "footer": "Bakıda düzəldilib.",
   "backToStudio": "Studiyanın bütün oyunları",
   "shotsTitle": "Oyundan kadrlar",
-  "shotsLabel": "Oyundan kadrlar, yana sürüşdür"
+  "shotsLabel": "Oyundan kadrlar, yana sürüşdür",
+  "roles": {
+    "unity": "Unity developer",
+    "artist3d": "3D artist",
+    "designer": "Oyun dizayneri"
+  },
+  "jamsTitle": "Game jam və hakatonlardan",
+  "jamsText": "2026-da dörd yarışmaya qatıldıq və dörd oyun düzəltdik. Dördünü də itch.io-dan pulsuz yükləmək olar.",
+  "jamPlace": "{n}-ci yer",
+  "jamTeams": "{n} komanda arasında",
+  "jamPlay": "itch.io-dan yüklə",
+  "jamTrailer": "Treylerə bax",
+  "jamAll": "itch.io səhifəmiz",
+  "jamTheme": "Mövzu: “{t}”"
 }

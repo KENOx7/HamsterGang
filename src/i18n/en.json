@@ -26,8 +26,8 @@
   "studioHint": "Pick a hamster to hear what's on its mind.",
   "gang": {
     "mint": [
-      "Mint hamster holding a drawing tablet",
-      "This is the right colour. Not changing it."
+      "Mint hamster coding on a desktop PC",
+      "It worked yesterday."
     ],
     "yellow": [
       "Yellow hamster coding on a laptop",
@@ -38,8 +38,8 @@
       "I'm not playing, I'm testing."
     ],
     "black": [
-      "Black hamster holding a mug of coffee",
-      "When's it out? Don't ask."
+      "Black hamster holding a drawing tablet",
+      "This is the right colour. Not changing it."
     ]
   },
   "pitTitle": "Take a break",
@@ -49,5 +49,18 @@
   "footer": "Made in Baku.",
   "backToStudio": "All games from the studio",
   "shotsTitle": "Shots from the game",
-  "shotsLabel": "Shots from the game, scroll sideways"
+  "shotsLabel": "Shots from the game, scroll sideways",
+  "roles": {
+    "unity": "Unity developer",
+    "artist3d": "3D artist",
+    "designer": "Game designer"
+  },
+  "jamsTitle": "From jams and hackathons",
+  "jamsText": "We entered four events in 2026 and made four games. All of them are free to download on itch.io.",
+  "jamPlace": "{n}th place",
+  "jamTeams": "out of {n} teams",
+  "jamPlay": "Download on itch.io",
+  "jamTrailer": "Watch the trailer",
+  "jamAll": "Our itch.io page",
+  "jamTheme": "Theme: “{t}”"
 }

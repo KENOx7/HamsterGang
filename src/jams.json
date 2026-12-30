@@ -1,0 +1,64 @@
+{
+  "itch": "https://kenox7.itch.io",
+  "games": [
+    {
+      "name": "Dönertective",
+      "cover": "/img/jam-donertective.webp",
+      "place": 5,
+      "teams": 19,
+      "jam": "GameponsJam Vol. 5",
+      "date": "2026-10",
+      "source": "https://hackathonhost.com/events/gameponsjam-vol-5",
+      "play": "https://kenox7.itch.io/donertective",
+      "trailer": "",
+      "az": "Dönərçisən, həm də polisin gizli köməkçisi. Sifarişləri çatdır, üzləri yadda saxla, masalarda qalan izləri araşdır. Tələsik ittiham günahsız birinə baha başa gələ bilər.",
+      "tr": "Dönercisin, aynı zamanda polisin gizli yardımcısı. Siparişleri yetiştir, yüzleri aklında tut, masalarda kalan izleri araştır. Aceleci bir suçlama masum birine pahalıya patlayabilir.",
+      "en": "You run a doner shop and quietly help the police. Serve the orders, remember the faces and check what people leave on the tables. Accuse too fast and an innocent customer pays for it.",
+      "theme": "Within Four Walls",
+      "news": {
+        "az": "Bu nəticə ilə Gamepons Compass IV oyun inkubasiya proqramına qəbul olunduq.",
+        "tr": "Bu sonuçla Gamepons Compass IV oyun kuluçka programına kabul edildik.",
+        "en": "The result got us into the Gamepons Compass IV game incubation program."
+      }
+    },
+    {
+      "name": "After Zero",
+      "cover": "/img/jam-after-zero.webp",
+      "jam": "GameJamPlus 2026/27",
+      "date": "2026-10",
+      "source": "https://hackathonhost.com/events/gamejamplus-2026-27-azerbaycan",
+      "play": "https://kenox7.itch.io/after-zero",
+      "trailer": "",
+      "az": "Karantin zonasında PSX üslublu şuter. Üç dəqiqə dözürsən, sıfırdan sonra əsl çətinlik başlayır.",
+      "tr": "Karantina bölgesinde PSX tarzı bir nişancı oyunu. Üç dakika dayanıyorsun, asıl zorluk sıfırdan sonra başlıyor.",
+      "en": "A PSX-style shooter in a quarantine zone. You last three minutes, and after zero it gets harder.",
+      "theme": "One More Time"
+    },
+    {
+      "name": "Echo",
+      "cover": "/img/jam-echo.webp",
+      "jam": "NeuroBridge AI Hackathon Baku 2026",
+      "date": "2026-10",
+      "source": "",
+      "play": "https://kenox7.itch.io/echo-who-is-human",
+      "trailer": "https://www.youtube.com/watch?v=NuvW6tmhg6w",
+      "theme": "",
+      "az": "Süni intellekt serverdən qaçıb və dörd şübhəlidən birinin içində gizlənir. Sorğu-sual et, ziddiyyəti tap, kimin insan olmadığına qərar ver.",
+      "tr": "Bir yapay zekâ sunucudan kaçtı ve dört şüpheliden birinin içinde saklanıyor. Sorgula, çelişkiyi bul, kimin insan olmadığına karar ver.",
+      "en": "An AI has escaped its server and is hiding inside one of four suspects. Question them, find the contradiction and decide who is not human."
+    },
+    {
+      "name": "Signal Lost",
+      "cover": "/img/jam-signal-lost.webp",
+      "jam": "OYU GameJam 2026",
+      "date": "2026-05",
+      "source": "https://itch.io/jam/oyu-gamejam-2026/rate/4603804",
+      "play": "https://kenox7.itch.io/signallost",
+      "trailer": "https://www.youtube.com/watch?v=bU7T9BxtiYI",
+      "az": "Yerdən 1024 km uzaqda, orbitdəki laboratoriyada keçən horror. Nəzarətdən çıxmış təcrübə obyekti arxandadır, çıxışı açmaq isə sənin işindir.",
+      "tr": "Dünya'dan 1024 km uzakta, yörüngedeki bir laboratuvarda geçen korku oyunu. Kontrolden çıkan denek peşinde, çıkışı açmak ise sana kalmış.",
+      "en": "Horror in an orbital lab, 1024 km from Earth. A test subject has got loose and is after you, and you have to open the exit.",
+      "theme": "Escape"
+    }
+  ]
+}

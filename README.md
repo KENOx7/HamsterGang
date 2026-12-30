@@ -13,6 +13,8 @@ npm run build    # dist/ qovluğuna yığır
 | Fayl | Nədir |
 |---|---|
 | `site.config.json` | Oyunların siyahısı, sayt ünvanı, əlaqə (`email`, `instagram`, `youtube`, `steam`). Boş qalan əlaqə saytda görünmür. |
+| `site.config.json` → `team` | Komanda: ad, rol, LinkedIn, `photo`. Şəkil kvadrat olsun, `public/img/team-<ad>.webp` kimi qoy. `photo` boşdursa, hamsterin üzü görünür. |
+| `src/jams.json` | Game jam və hakaton oyunları, tutduğumuz yerlər |
 | `src/i18n/*.json` | Studiya səhifəsinin mətnləri |
 | `src/games/<oyun>/` | Bir oyunun mətnləri, şəkilləri və özünə aid hissələri |
 | `src/hero.js`, `src/hamster3d.js` | `src/logo.svg`-dən qurulan 3D loqo və hamsterlər |

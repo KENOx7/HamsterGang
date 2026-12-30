@@ -1,5 +1,11 @@
 {
   "url": "https://hamstergang.vercel.app",
   "games": ["old-city-doner"],
-  "contact": { "email": "", "instagram": "", "youtube": "", "steam": "" }
+  "contact": {"email": "", "instagram": "", "youtube": "", "steam": ""},
+  "team": [
+    {"hamster": "mint", "name": "Kanan Ahmadov", "role": "unity", "photo": "/img/team-kanan.webp", "linkedin": "https://www.linkedin.com/in/kanan-ahmadov-774647291/"},
+    {"hamster": "yellow", "name": "Ayaz Babashov", "role": "unity", "photo": "", "linkedin": "https://www.linkedin.com/in/ayaz-babashov-982b71368/"},
+    {"hamster": "lilac", "name": "Inji Rustamli", "role": "designer", "photo": "", "linkedin": "https://www.linkedin.com/in/inji-rustamli-11a70a378/"},
+    {"hamster": "black", "name": "Mirkamil Quliyev", "role": "artist3d", "photo": "", "linkedin": "https://www.linkedin.com/in/mirkamil-quliyev-4996a7392/"}
+  ]
 }

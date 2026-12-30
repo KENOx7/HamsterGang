@@ -18,7 +18,7 @@ function write(file, html) {
 export async function writePages() {
   const { renderHome } = await load('scripts/templates/home.mjs');
   const { renderGame } = await load('scripts/templates/game.mjs');
-  const config = json('site.config.json');
+  const config = json('site.config.json'), jams = json('src/jams.json');
   const all = LANGS.map((l) => json(`src/i18n/${l}.json`));
   const games = config.games.map((slug) => {
     const dir = `src/games/${slug}/`;
@@ -26,7 +26,7 @@ export async function writePages() {
   });
   const written = [];
   for (const t of all) {
-    written.push(write(`.${t.path}index.html`, renderHome(t, all, config, games)));
+    written.push(write(`.${t.path}index.html`, renderHome(t, all, config, games, jams)));
     for (const g of games) {
       const own = `src/games/${g.slug}/sections.mjs`;
       written.push(write(`.${t.path}${g.slug}/index.html`, renderGame(t, all, config, g, fs.existsSync(own) ? await load(own) : null)));
