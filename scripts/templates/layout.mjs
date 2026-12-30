@@ -1,5 +1,5 @@
 export const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const LINKS = { email: (v) => ['mailto:' + v, v], instagram: (v) => [v, 'Instagram'], youtube: (v) => [v, 'YouTube'], steam: (v) => [v, 'Steam'] };
+const LINKS = { email: (v) => ['mailto:' + v, v], instagram: (v) => [v, 'Instagram'], youtube: (v) => [v, 'YouTube'], steam: (v) => [v, 'Steam'], itch: (v) => [v, 'itch.io'] };
 
 export const langNav = (t, all, sub, cls) => `<nav class="${cls}" aria-label="${esc(t.langLabel)}">${all.map((l) =>
   `<a href="${l.path}${sub}" lang="${l.lang}" hreflang="${l.lang}"${l.lang === t.lang ? ' aria-current="page"' : ''}>${l.lang.toUpperCase()}</a>`).join('')}</nav>`;
