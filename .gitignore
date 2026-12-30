@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.claude/
+.vercel/
+# written by scripts/pages.mjs
+/index.html
+/*/index.html
+/*/*/index.html

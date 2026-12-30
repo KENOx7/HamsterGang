@@ -1,0 +1,86 @@
+{
+  "title": "Old City Doner | HamsterGang",
+  "summary": "İçərişəhərdə dönər köşkü simulyatoru. Əti özün kəsirsən, sifarişi özün yığırsan, qiyməti özün qoyursan.",
+  "status": "PC üçün hazırlanır",
+  "navPlay": "Dönər kəs",
+  "navShots": "Kadrlar",
+  "navRecipe": "Reseptin",
+  "heroLine": "İçərişəhər acdır!",
+  "heroCta": "Dönər kəs",
+  "gameTitle": "“Bir dönər, pomidorsuz!”",
+  "gameText": "Old City Doner birinci şəxsdən oynanılan dönər köşkü simulyatorudur. Əti özün kəsirsən, sifarişi özün yığırsan, qiyməti də özün qoyursan. Növbə isə gözləmir.",
+  "playTitle": "Növbədə müştəri var",
+  "playCanvas": "Oyundakı dönər aparatı. Əti kəsmək üçün barmağını və ya siçanı ətin üstündə aşağı çək.",
+  "stepCarve": "Əti kəs",
+  "stepFill": "Dönəri yığ",
+  "stepServe": "Təhvil ver",
+  "carveHint": "Ətin üstündə aşağı çək",
+  "carveButton": "Bir dilim kəs",
+  "fillHint": "Müştəri nə istədi?",
+  "serveButton": "Təhvil ver",
+  "nextButton": "Növbəti müştəri",
+  "order": "Sifariş",
+  "strips": "dilim",
+  "till": "Kassa",
+  "tomato": "Pomidor",
+  "fries": "Kartof",
+  "mayo": "Mayonez",
+  "greens": "Göyərti",
+  "pickle": "Turşu",
+  "pepper": "Acı bibər",
+  "meat": "Ət",
+  "orders": [
+    "Bir dönər, pomidorsuz! Qalanı olsun, turşu və acı lazım deyil.",
+    "Mənə hər şeydən qoy. Hər şeydən!",
+    "Ancaq ət və kartof. Başqa heç nə.",
+    "Acı bibər, pomidor, mayonez. Göyərti görməyim.",
+    "Kartofsuz, turşusuz, acısız. Tələsirəm!"
+  ],
+  "resultPerfect": "Düz istədiyim kimi. Bunu heç kimə deməyəcəm.",
+  "resultOk": "Yeyilir. Amma mən bunu istəməmişdim.",
+  "resultBad": "Bu nədir? Mən dönər istəmişdim.",
+  "resultMissing": "Çatmayan:",
+  "resultExtra": "Artıq:",
+  "quality": "Keyfiyyət",
+  "paid": "Ödədi",
+  "tip": "bəxşiş",
+  "dayTitle": "Oyunda bir gün",
+  "day": [
+    {
+      "t": "09:00",
+      "h": "Köşkü aç",
+      "p": "Ehtiyat al, əti şişə tax. Soyuducuda nə qaldığına da bax."
+    },
+    {
+      "t": "12:00",
+      "h": "Nahar növbəsi",
+      "p": "Müştərilər on saniyədən bir gəlir. Səhv sifariş reputasiyanı salır, düzgün sifariş bəxşiş gətirir."
+    },
+    {
+      "t": "18:00",
+      "h": "Axşam növbəsi",
+      "p": "Bəlkə yağış yağır, bəlkə küçədə hadisə var. Növbə yenə uzundur."
+    },
+    {
+      "t": "21:00",
+      "h": "Kassanı say",
+      "p": "Qazancınla yeni avadanlıq al, köşkü böyüt, ya da aşpaz və kassir götür."
+    }
+  ],
+  "shots": {
+    "kiosk": "Köşkün. Hələlik balacadır.",
+    "counter": "Günün çox hissəsini burada keçirəcəksən.",
+    "square": "İçərişəhər metrosunun meydanı və qala divarı.",
+    "park": "Köşkün yanındakı park."
+  },
+  "recipeTitle": "Sən dönəri necə sevirsən?",
+  "recipeText": "İçliyi seç, reseptini kart kimi yüklə və dostlarına göstər.",
+  "recipeName": "Reseptin adı",
+  "recipePlaceholder": "Məsələn: Gecə saat 2 dönəri",
+  "recipeDefault": "Mənim dönərim",
+  "recipeDownload": "Kartı yüklə",
+  "recipeShare": "Paylaş",
+  "recipeOnlyMeat": "Ancaq ət. Hörmət.",
+  "recipeFillings": "İçlik",
+  "recipeCanvas": "Resept kartının görünüşü"
+}

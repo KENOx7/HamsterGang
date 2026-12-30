@@ -1,0 +1,53 @@
+{
+  "lang": "az",
+  "path": "/",
+  "locale": "az_AZ",
+  "skip": "Məzmuna keç",
+  "langLabel": "Dil",
+  "navLabel": "Səhifə bölmələri",
+  "contactTitle": "Bizə yaz",
+  "title": "HamsterGang | Bakıdan müstəqil oyun studiyası",
+  "description": "HamsterGang Bakıdan dörd nəfərlik müstəqil oyun studiyasıdır. Yerli mədəniyyətdən və gündəlik həyatdan oyunlar düzəldirik.",
+  "home": "HamsterGang ana səhifə",
+  "navGames": "Oyunlar",
+  "navStudio": "Studiya",
+  "navPit": "Fasilə",
+  "heroLine": "Dörd hamster oyun düzəldir",
+  "heroText": "HamsterGang Bakıdan dörd nəfərlik müstəqil oyun studiyasıdır.",
+  "heroCta": "Oyunlarımız",
+  "heroPoke": "Hamsterlərə toxun, onsuz da əsəbidirlər.",
+  "heroCanvas": "HamsterGang loqosu: dörd əsəbi hamster şar hərflərin üstündən baxır",
+  "gamesTitle": "Oyunlarımız",
+  "gameLink": "Oyunun səhifəsi",
+  "nextTitle": "Növbəti oyun",
+  "nextText": "Adı hələ yoxdur. Hamsterlər mübahisə edir.",
+  "studioTitle": "Dörd nəfər, bir studiya",
+  "studioText": "Dördümüz hakatonlarda birlikdə oyun hazırlaya-hazırlaya HamsterGang olduq. Yerli mədəniyyətdən və gündəlik həyatdan ilhamlanırıq. Oyunlarımız sadə, əl ilə hiss olunan və buralı adama doğma gələn olsun istəyirik.",
+  "studioHint": "Bir hamster seç, nə düşündüyünü desin.",
+  "gang": {
+    "mint": [
+      "Yaşıl hamster əlində qrafik planşet tutub",
+      "Bu rəng düz rəngdir. Dəyişmirəm."
+    ],
+    "yellow": [
+      "Sarı hamster noutbukda kod yazır",
+      "Məndə işləyir."
+    ],
+    "lilac": [
+      "Bənövşəyi hamster geympadla oynayır",
+      "Oynamıram, test edirəm."
+    ],
+    "black": [
+      "Qara hamster əlində qəhvə fincanı tutub",
+      "Nə vaxt çıxır? Soruşma."
+    ]
+  },
+  "pitTitle": "Fasilə",
+  "pitText": "Hamsterləri tut, at, bir-birinə vur. Heç nə qazandırmır.",
+  "pitAdd": "Bir hamster də at",
+  "pitCanvas": "Üst-üstə yığılmış şar hamsterlər. Siçan və ya barmaqla tutub atmaq olur.",
+  "footer": "Bakıda düzəldilib.",
+  "backToStudio": "Studiyanın bütün oyunları",
+  "shotsTitle": "Oyundan kadrlar",
+  "shotsLabel": "Oyundan kadrlar, yana sürüşdür"
+}

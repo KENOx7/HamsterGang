@@ -1,0 +1,86 @@
+{
+  "title": "Old City Doner | HamsterGang",
+  "summary": "A doner shop simulator set in Baku's Old City. You carve the meat, build the order and set the price yourself.",
+  "status": "In development for PC",
+  "navPlay": "Carve a doner",
+  "navShots": "Shots",
+  "navRecipe": "Your recipe",
+  "heroLine": "The Old City is hungry!",
+  "heroCta": "Carve a doner",
+  "gameTitle": "“One doner, no tomato!”",
+  "gameText": "Old City Doner is a first-person doner shop simulator. You carve the meat, build the order and set the price yourself. The queue does not wait.",
+  "playTitle": "There's a customer waiting",
+  "playCanvas": "The doner machine from the game. Drag down over the meat with your finger or mouse to carve it.",
+  "stepCarve": "Carve the meat",
+  "stepFill": "Build the doner",
+  "stepServe": "Hand it over",
+  "carveHint": "Drag down over the meat",
+  "carveButton": "Carve a slice",
+  "fillHint": "What did they ask for?",
+  "serveButton": "Hand it over",
+  "nextButton": "Next customer",
+  "order": "Order",
+  "strips": "slices",
+  "till": "Till",
+  "tomato": "Tomato",
+  "fries": "Fries",
+  "mayo": "Mayo",
+  "greens": "Greens",
+  "pickle": "Pickles",
+  "pepper": "Hot pepper",
+  "meat": "Meat",
+  "orders": [
+    "One doner, no tomato! The rest is fine, but skip the pickles and the hot stuff.",
+    "Give me everything. Everything!",
+    "Just meat and fries. Nothing else.",
+    "Hot pepper, tomato, mayo. Don't let me see any greens.",
+    "No fries, no pickles, nothing hot. I'm in a hurry!"
+  ],
+  "resultPerfect": "Exactly what I wanted. I won't tell anyone.",
+  "resultOk": "It's edible. It's not what I ordered.",
+  "resultBad": "What is this? I asked for a doner.",
+  "resultMissing": "Missing:",
+  "resultExtra": "Not ordered:",
+  "quality": "Quality",
+  "paid": "Paid",
+  "tip": "tip",
+  "dayTitle": "A day in the game",
+  "day": [
+    {
+      "t": "09:00",
+      "h": "Open the shop",
+      "p": "Buy supplies and load the spit. Check what's left in the fridge, too."
+    },
+    {
+      "t": "12:00",
+      "h": "Lunch rush",
+      "p": "A customer every ten seconds. A wrong order costs you reputation, a good one earns a tip."
+    },
+    {
+      "t": "18:00",
+      "h": "Dinner rush",
+      "p": "Maybe it's raining, maybe something is going on in the street. The queue is long either way."
+    },
+    {
+      "t": "21:00",
+      "h": "Count the till",
+      "p": "Spend what you earned on new equipment, a bigger shop, or a cook and a cashier."
+    }
+  ],
+  "shots": {
+    "kiosk": "Your shop. Small, for now.",
+    "counter": "You'll spend most of your day here.",
+    "square": "The square at Icherisheher metro, by the city wall.",
+    "park": "The park next to the shop."
+  },
+  "recipeTitle": "How do you like your doner?",
+  "recipeText": "Pick the fillings, save your recipe as a card and show your friends.",
+  "recipeName": "Recipe name",
+  "recipePlaceholder": "For example: The 2 a.m. doner",
+  "recipeDefault": "My doner",
+  "recipeDownload": "Save the card",
+  "recipeShare": "Share",
+  "recipeOnlyMeat": "Just meat. Respect.",
+  "recipeFillings": "Fillings",
+  "recipeCanvas": "Preview of the recipe card"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Old City Doner",
+  "logo": { "src": "/img/old-city-doner.webp", "width": 900, "height": 736 },
+  "cover": "kiosk",
+  "shots": ["kiosk", "counter", "square", "park"],
+  "ogImage": "/img/og-old-city-doner.jpg"
+}

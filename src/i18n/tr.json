@@ -1,0 +1,53 @@
+{
+  "lang": "tr",
+  "path": "/tr/",
+  "locale": "tr_TR",
+  "skip": "İçeriğe geç",
+  "langLabel": "Dil",
+  "navLabel": "Sayfa bölümleri",
+  "contactTitle": "Bize yaz",
+  "title": "HamsterGang | Bakü'den bağımsız oyun stüdyosu",
+  "description": "HamsterGang, Bakü'den dört kişilik bağımsız bir oyun stüdyosu. Yerel kültürden ve gündelik hayattan oyunlar yapıyoruz.",
+  "home": "HamsterGang ana sayfa",
+  "navGames": "Oyunlar",
+  "navStudio": "Stüdyo",
+  "navPit": "Mola",
+  "heroLine": "Dört hamster oyun yapıyor",
+  "heroText": "HamsterGang, Bakü'den dört kişilik bağımsız bir oyun stüdyosu.",
+  "heroCta": "Oyunlarımız",
+  "heroPoke": "Hamsterlara dokun, zaten sinirliler.",
+  "heroCanvas": "HamsterGang logosu: dört sinirli hamster balon harflerin üstünden bakıyor",
+  "gamesTitle": "Oyunlarımız",
+  "gameLink": "Oyunun sayfası",
+  "nextTitle": "Sıradaki oyun",
+  "nextText": "Henüz adı yok. Hamsterlar tartışıyor.",
+  "studioTitle": "Dört kişi, bir stüdyo",
+  "studioText": "Dördümüz hackathonlarda birlikte oyun yapa yapa HamsterGang olduk. Yerel kültürden ve gündelik hayattan ilham alıyoruz. Oyunlarımız sade, elle hissedilen ve buralı birine tanıdık gelen oyunlar olsun istiyoruz.",
+  "studioHint": "Bir hamster seç, ne düşündüğünü söylesin.",
+  "gang": {
+    "mint": [
+      "Yeşil hamster elinde çizim tableti tutuyor",
+      "Bu renk doğru renk. Değiştirmem."
+    ],
+    "yellow": [
+      "Sarı hamster dizüstü bilgisayarda kod yazıyor",
+      "Bende çalışıyor."
+    ],
+    "lilac": [
+      "Mor hamster oyun koluyla oynuyor",
+      "Oynamıyorum, test ediyorum."
+    ],
+    "black": [
+      "Siyah hamster elinde kahve kupası tutuyor",
+      "Ne zaman çıkıyor? Sorma."
+    ]
+  },
+  "pitTitle": "Mola",
+  "pitText": "Hamsterları tut, fırlat, birbirine çarptır. Hiçbir şey kazandırmaz.",
+  "pitAdd": "Bir hamster daha at",
+  "pitCanvas": "Üst üste yığılmış top hamsterlar. Fare ya da parmakla tutup fırlatabilirsin.",
+  "footer": "Bakü'de yapıldı.",
+  "backToStudio": "Stüdyonun tüm oyunları",
+  "shotsTitle": "Oyundan kareler",
+  "shotsLabel": "Oyundan kareler, yana kaydır"
+}

@@ -1,0 +1,53 @@
+{
+  "lang": "en",
+  "path": "/en/",
+  "locale": "en_US",
+  "skip": "Skip to content",
+  "langLabel": "Language",
+  "navLabel": "Page sections",
+  "contactTitle": "Write to us",
+  "title": "HamsterGang | Independent game studio from Baku",
+  "description": "HamsterGang is an independent game studio of four from Baku. We make games out of local culture and everyday life.",
+  "home": "HamsterGang home",
+  "navGames": "Games",
+  "navStudio": "Studio",
+  "navPit": "Break",
+  "heroLine": "Four hamsters making games",
+  "heroText": "HamsterGang is an independent game studio of four from Baku.",
+  "heroCta": "See our games",
+  "heroPoke": "Poke the hamsters. They're already annoyed.",
+  "heroCanvas": "The HamsterGang logo: four grumpy hamsters peeking over balloon letters",
+  "gamesTitle": "Our games",
+  "gameLink": "Go to the game",
+  "nextTitle": "The next game",
+  "nextText": "No name yet. The hamsters are arguing.",
+  "studioTitle": "Four people, one studio",
+  "studioText": "The four of us kept making games together at hackathons until we were HamsterGang. Local culture and everyday life are where our ideas come from. We want our games to be simple, hands-on, and familiar if you're from around here.",
+  "studioHint": "Pick a hamster to hear what's on its mind.",
+  "gang": {
+    "mint": [
+      "Mint hamster holding a drawing tablet",
+      "This is the right colour. Not changing it."
+    ],
+    "yellow": [
+      "Yellow hamster coding on a laptop",
+      "Works on my machine."
+    ],
+    "lilac": [
+      "Lilac hamster playing with a game controller",
+      "I'm not playing, I'm testing."
+    ],
+    "black": [
+      "Black hamster holding a mug of coffee",
+      "When's it out? Don't ask."
+    ]
+  },
+  "pitTitle": "Take a break",
+  "pitText": "Grab the hamsters, throw them, smash them together. You win nothing.",
+  "pitAdd": "Drop another hamster",
+  "pitCanvas": "A pile of ball-shaped hamsters you can grab and throw with a mouse or finger.",
+  "footer": "Made in Baku.",
+  "backToStudio": "All games from the studio",
+  "shotsTitle": "Shots from the game",
+  "shotsLabel": "Shots from the game, scroll sideways"
+}

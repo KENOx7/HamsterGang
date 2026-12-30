@@ -1,0 +1,86 @@
+{
+  "title": "Old City Doner | HamsterGang",
+  "summary": "Bakü'nün İçerişehir semtinde bir dönerci simülatörü. Eti kendin kesiyor, siparişi kendin hazırlıyor, fiyatı kendin koyuyorsun.",
+  "status": "PC için geliştiriliyor",
+  "navPlay": "Döner kes",
+  "navShots": "Kareler",
+  "navRecipe": "Tarifin",
+  "heroLine": "İçerişehir acıktı!",
+  "heroCta": "Döner kes",
+  "gameTitle": "“Bir döner, domatessiz!”",
+  "gameText": "Old City Doner, birinci şahıs bakış açılı bir dönerci simülatörü. Eti kendin kesiyor, siparişi kendin hazırlıyor, fiyatı da kendin koyuyorsun. Sıra ise beklemiyor.",
+  "playTitle": "Sırada müşteri var",
+  "playCanvas": "Oyundaki döner ocağı. Eti kesmek için parmağını ya da fareyi etin üzerinde aşağı çek.",
+  "stepCarve": "Eti kes",
+  "stepFill": "Döneri hazırla",
+  "stepServe": "Teslim et",
+  "carveHint": "Etin üzerinde aşağı çek",
+  "carveButton": "Bir dilim kes",
+  "fillHint": "Müşteri ne istedi?",
+  "serveButton": "Teslim et",
+  "nextButton": "Sıradaki müşteri",
+  "order": "Sipariş",
+  "strips": "dilim",
+  "till": "Kasa",
+  "tomato": "Domates",
+  "fries": "Patates",
+  "mayo": "Mayonez",
+  "greens": "Yeşillik",
+  "pickle": "Turşu",
+  "pepper": "Acı biber",
+  "meat": "Et",
+  "orders": [
+    "Bir döner, domatessiz! Kalanı olsun, turşu ve acı istemem.",
+    "Bana her şeyden koy. Her şeyden!",
+    "Sadece et ve patates. Başka hiçbir şey.",
+    "Acı biber, domates, mayonez. Yeşillik görmeyeyim.",
+    "Patatessiz, turşusuz, acısız. Acelem var!"
+  ],
+  "resultPerfect": "Tam istediğim gibi. Bunu kimseye söylemem.",
+  "resultOk": "Yenir. Ama ben bunu istememiştim.",
+  "resultBad": "Bu ne? Ben döner istemiştim.",
+  "resultMissing": "Eksik:",
+  "resultExtra": "Fazla:",
+  "quality": "Kalite",
+  "paid": "Ödedi",
+  "tip": "bahşiş",
+  "dayTitle": "Oyunda bir gün",
+  "day": [
+    {
+      "t": "09:00",
+      "h": "Dükkânı aç",
+      "p": "Malzeme al, eti şişe tak. Dolapta ne kaldığına da bak."
+    },
+    {
+      "t": "12:00",
+      "h": "Öğle yoğunluğu",
+      "p": "Her on saniyede bir müşteri geliyor. Yanlış sipariş itibarını düşürür, doğru sipariş bahşiş getirir."
+    },
+    {
+      "t": "18:00",
+      "h": "Akşam yoğunluğu",
+      "p": "Belki yağmur yağıyor, belki sokakta bir olay var. Sıra yine uzun."
+    },
+    {
+      "t": "21:00",
+      "h": "Kasayı say",
+      "p": "Kazancınla yeni ekipman al, dükkânı büyüt ya da aşçı ve kasiyer tut."
+    }
+  ],
+  "shots": {
+    "kiosk": "Dükkânın. Şimdilik küçük.",
+    "counter": "Günün çoğunu burada geçireceksin.",
+    "square": "İçerişehir metro meydanı ve kale duvarı.",
+    "park": "Dükkânın yanındaki park."
+  },
+  "recipeTitle": "Sen döneri nasıl seversin?",
+  "recipeText": "Malzemeleri seç, tarifini kart olarak indir ve arkadaşlarına göster.",
+  "recipeName": "Tarifin adı",
+  "recipePlaceholder": "Örneğin: Gece 2 döneri",
+  "recipeDefault": "Benim dönerim",
+  "recipeDownload": "Kartı indir",
+  "recipeShare": "Paylaş",
+  "recipeOnlyMeat": "Sadece et. Saygılar.",
+  "recipeFillings": "Malzemeler",
+  "recipeCanvas": "Tarif kartının görünümü"
+}
