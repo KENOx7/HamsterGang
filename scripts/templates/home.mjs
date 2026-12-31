@@ -1,4 +1,4 @@
-import { layout, scenery, langNav, contacts, pressLink, esc } from './layout.mjs';
+import { layout, scenery, pit, esc } from './layout.mjs';
 
 export function renderHome(t, all, config, games, jams) {
   const card = (g, i) => {
@@ -21,20 +21,20 @@ export function renderHome(t, all, config, games, jams) {
     </li>`;
   // A member without a photo gets the hamster's portrait; an empty role is left out.
   const member = (m) => `<li class="crew">
-      <button type="button" class="member" aria-expanded="false"><span class="bubble">${esc(t.gang[m.hamster][1])}</span><img src="/img/dev-${m.hamster}.webp" alt="${esc(t.gang[m.hamster][0])}" width="620" height="800" loading="lazy"></button>
+      <button type="button" class="member" data-hamster="${m.hamster}" aria-expanded="false"><span class="bubble">${esc(t.gang[m.hamster][1])}</span><img src="/img/dev-${m.hamster}.webp" alt="${esc(t.gang[m.hamster][0])}" width="620" height="800" loading="lazy"></button>
       <div class="plate">
         <img src="${esc(m.photo || `/img/face-${m.hamster}.webp`)}" alt="${m.photo ? esc(m.name) : ''}" width="320" height="320" loading="lazy">
         <div><h3>${esc(m.name)}</h3>${m.role ? `<p>${esc(t.roles[m.role])}</p>` : ''}<a href="${esc(m.linkedin)}" aria-label="LinkedIn: ${esc(m.name)}">LinkedIn</a></div>
       </div>
     </li>`;
   return layout({
-    t, all, config, title: t.title, description: t.description, image: '/img/og.jpg', preload: '/img/city-skyline.webp', entry: '/src/home.js',
+    t, all, config, title: t.title, description: t.description, image: '/img/og.jpg', preload: '/img/hero-logo.webp', entry: '/src/home.js',
     links: [['#games', t.navGames], ['#studio', t.navStudio], ['#pit', t.navPit]],
     strings: { lang: t.lang },
     body: `<main id="main">
 <section class="hero">
   ${scenery('/img/city-studio.webp')}
-  <img class="hero-fallback" src="/img/logo.svg" alt="" width="1263" height="800">
+  <div class="hero-stage"><img class="hero-poster" src="/img/hero-logo.webp" alt="" width="1300" height="860" fetchpriority="high"></div>
   <canvas id="hero-canvas" role="img" aria-label="${esc(t.heroCanvas)}"></canvas>
   <div class="hero-copy">
     <h1>${esc(t.heroLine)}</h1>
@@ -49,14 +49,14 @@ export function renderHome(t, all, config, games, jams) {
     <h2 id="games-title">${esc(t.gamesTitle)}</h2>
     <ul class="games-list">
     ${games.map(card).join('\n    ')}
-    <li class="game-next"><span class="game-next-art" aria-hidden="true">?</span><h3>${esc(t.nextTitle)}</h3><p>${esc(t.nextText)}</p></li>
+    <li class="game-next"><canvas id="box-canvas" role="img" aria-label="${esc(t.boxCanvas)}"></canvas><h3>${esc(t.nextTitle)}</h3><p>${esc(t.nextText)}</p></li>
     </ul>
   </div>
 </section>
 
 <section class="jams" id="jams" aria-labelledby="jams-title">
   <div class="wrap">
-    <div class="jams-head"><h2 id="jams-title">${esc(t.jamsTitle)}</h2><p>${esc(t.jamsText)}</p></div>
+    <div class="jams-top"><div><h2 id="jams-title">${esc(t.jamsTitle)}</h2><p>${esc(t.jamsText)}</p></div><canvas id="wheel-canvas" role="img" aria-label="${esc(t.wheelCanvas)}"></canvas></div>
     <ul class="jams-list">
     ${jams.games.map(jam).join('\n    ')}
     </ul>
@@ -69,27 +69,15 @@ export function renderHome(t, all, config, games, jams) {
     <h2 id="studio-title">${esc(t.studioTitle)}</h2>
     <div><p>${esc(t.studioText)}</p><p class="studio-hint">${esc(t.studioHint)}</p></div>
   </div>
-  <ul class="lineup">
+  <div class="room">
+    <canvas id="lineup-canvas" aria-hidden="true"></canvas>
+    <ul class="lineup">
     ${config.team.map(member).join('\n    ')}
-  </ul>
+    </ul>
+  </div>
 </section>
 </main>
 
-<footer class="pit" id="pit">
-  <div class="wrap pit-copy">
-    <div>
-      <h2>${esc(t.pitTitle)}</h2>
-      <p>${esc(t.pitText)}</p>
-      <button type="button" class="button" id="pit-add">${esc(t.pitAdd)}</button>
-    </div>
-    <div class="pit-side">
-      ${contacts(t, config)}
-      ${langNav(t, all, '', 'langs langs-footer')}
-      <p>${pressLink(t)}</p>
-      <p>${esc(t.footer)}</p>
-    </div>
-  </div>
-  <canvas id="pit-canvas" role="img" aria-label="${esc(t.pitCanvas)}"></canvas>
-</footer>`,
+${pit(t, all, config, '')}`,
   });
 }

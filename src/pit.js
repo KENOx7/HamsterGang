@@ -92,6 +92,8 @@ export function createPit(canvas) {
 
   const m = new THREE.Matrix4(), p = new THREE.Vector3(), s = new THREE.Vector3(), dq = new THREE.Quaternion(), axis = new THREE.Vector3();
   const counts = kinds.map(() => 0);
+  renderer.shadowMap.autoUpdate = false; // every other frame is enough
+  let odd = false;
   const frame = (dt) => {
     const n = Math.max(1, Math.ceil(dt * 180));
     for (let i = 0; i < n; i++) step(dt / n);
@@ -107,6 +109,7 @@ export function createPit(canvas) {
       for (const mesh of kinds[b.kind]) mesh.setMatrixAt(slot, m);
     }
     kinds.forEach((meshes, k) => meshes.forEach((mesh) => { mesh.count = counts[k]; mesh.instanceMatrix.needsUpdate = true; }));
+    renderer.shadowMap.needsUpdate = odd = !odd;
     renderer.render(scene, camera);
   };
   runWhileVisible(canvas, frame);

@@ -1,4 +1,5 @@
 import { strings as t, hasWebGL, whenNear } from '../../common.js';
+import '../../footer.js';
 import { createGame } from './game.js';
 import { createRecipe } from './recipe.js';
 

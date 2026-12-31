@@ -1,4 +1,5 @@
 import { strings } from './common.js';
+import './footer.js';
 
 document.querySelectorAll('[data-copy]').forEach((button) => {
   const label = button.textContent;

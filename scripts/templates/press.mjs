@@ -1,4 +1,4 @@
-import { layout, foot, esc } from './layout.mjs';
+import { layout, pit, esc } from './layout.mjs';
 
 const award = (t, g) => `${g.jam}: ${t.jamPlace.replace('{n}', g.place)}, ${t.jamTeams.replace('{n}', g.teams)}`;
 export const studioFacts = (t, config, games, jams) => [
@@ -95,6 +95,6 @@ ${games.filter((g) => g[t.lang].press).map(game).join('\n')}
   </div>
 </section>
 </main>
-${foot(t, all, config, 'press/', t.path, t.home)}`,
+${pit(t, all, config, 'press/', [t.path, t.home])}`,
   });
 }

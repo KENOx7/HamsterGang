@@ -26,7 +26,7 @@ export function createRecipe(t) {
   let run = 0;
   const draw = async () => {
     const id = ++run, fillings = picked();
-    const [chef, logo, city, meat, ...food] = await Promise.all(['gang-mint.webp', 'logo.svg', 'city-skyline.webp', 'food-meat.webp', ...fillings.map((f) => `food-${f}.webp`)].map((f) => image('/img/' + f)));
+    const [chef, logo, city, meat, ...food] = await Promise.all(['chef-mint.webp', 'logo.svg', 'city-skyline.webp', 'food-meat.webp', ...fillings.map((f) => `food-${f}.webp`)].map((f) => image('/img/' + f)));
     await document.fonts.load('80px "Cherry Bomb One"', 'Əşığü');
     if (id !== run) return;
     const W = 1080, H = 1350, body = '"Onest Variable", sans-serif';

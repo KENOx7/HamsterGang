@@ -23,7 +23,11 @@ export const HAMSTERS = [
 ];
 
 
-export function createLogoKit() {
+let kit;
+/** Every scene on the page shares one set of geometry and materials. */
+export const createLogoKit = () => (kit ??= build());
+
+function build() {
   const vinyl = (color, extra) => new THREE.MeshPhysicalMaterial({ color, roughness: 0.42, clearcoat: 0.55, clearcoatRoughness: 0.28, ...extra });
   const flat = (color) => new THREE.MeshBasicMaterial({ color, side: THREE.DoubleSide });
   const ink = flat(0x000100);
@@ -70,8 +74,8 @@ export function createLogoKit() {
   };
   const tessellate = new TessellateModifier(9, 5);
 
-  /** One hamster head with its face, centred on its own origin. */
-  const buildHead = (h) => {
+  /** One hamster head with its face, centred on its own origin. `even` gives every head the same pair of ears. */
+  const buildHead = (h, { even = false } = {}) => {
     const [cx, cy] = h.center;
     const skin = vinyl(h.color, h.light ? { roughness: 0.35, clearcoat: 0.9 } : {});
     const head = new THREE.Group();
@@ -81,13 +85,20 @@ export function createLogoKit() {
     body.castShadow = body.receiveShadow = true;
     head.add(body, hull(ball, 7));
 
-    h.ears.forEach(([ex, ey]) => {
+    // Each head leans its own way in the logo. `even` measures that from the eyes and stands the head up straight.
+    const [left, right] = h.eyes.map((sub) => new THREE.Box2().setFromPoints(paths[h.path].subPaths[sub].getPoints(6)).getCenter(new THREE.Vector2())).sort((p, q) => p.x - q.x);
+    const a = Math.atan2(right.y - left.y, right.x - left.x);
+    if (even) head.rotation.z = a;
+    const ears = even
+      ? [-86, 86].map((x) => [x * Math.cos(a) + 126 * Math.sin(a), 126 * Math.cos(a) - x * Math.sin(a)].map((v) => v * h.radius / 141))
+      : h.ears.map(([ex, ey]) => [ex - cx, cy - ey]);
+    ears.forEach(([x, y]) => {
       const ring = new THREE.TorusGeometry(46, 16, 20, 48).scale(1, 1, 1.25);
       const ear = new THREE.Group();
       const mesh = new THREE.Mesh(ring, skin);
       mesh.castShadow = true;
       ear.add(mesh, hull(ring, 6));
-      ear.position.set(ex - cx, -(ey - cy), -14);
+      ear.position.set(x, y, -14);
       ear.userData.wiggle = new Spring(0, 260, 7);
       head.add(ear);
       (head.userData.ears ||= []).push(ear);
@@ -134,5 +145,5 @@ export function createLogoKit() {
     return [...buckets].map(([material, list]) => ({ material, geometry: mergeGeometries(list) }));
   };
 
-  return { paths, vinyl, flat, ink, white, mint, puffy, slab, buildHead, mergedHead };
+  return { paths, vinyl, flat, ink, white, mint, puffy, slab, hull, buildHead, mergedHead };
 }

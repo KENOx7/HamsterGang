@@ -52,11 +52,23 @@ ${body}
 `;
 }
 
-export const foot = (t, all, config, sub, href, label) => `<footer class="foot">
-  <div class="wrap footer-grid">
-    <a class="foot-home" href="${href}"><img src="/img/logo.svg" alt="HamsterGang" width="1263" height="800" loading="lazy"><span>${esc(label)}</span></a>
-    <div>${contacts(t, config)}${langNav(t, all, sub, 'langs langs-footer')}${sub === 'press/' ? '' : `<p>${pressLink(t)}</p>`}<p>${esc(t.footer)}</p></div>
+/** The footer of every page: contacts, languages and the pile of hamsters to throw around. `back` is [address, label]. */
+export const pit = (t, all, config, sub, back) => `<footer class="pit" id="pit">
+  <div class="wrap pit-copy">
+    <div>
+      <h2>${esc(t.pitTitle)}</h2>
+      <p>${esc(t.pitText)}</p>
+      <button type="button" class="button" id="pit-add">${esc(t.pitAdd)}</button>
+    </div>
+    <div class="pit-side">
+      ${back ? `<p><a class="press-link" href="${back[0]}">${esc(back[1])}</a></p>` : ''}
+      ${contacts(t, config)}
+      ${langNav(t, all, sub, 'langs langs-footer')}
+      ${sub === 'press/' ? '' : `<p>${pressLink(t)}</p>`}
+      <p>${esc(t.footer)}</p>
+    </div>
   </div>
+  <canvas id="pit-canvas" role="img" aria-label="${esc(t.pitCanvas)}"></canvas>
 </footer>`;
 
 export const pressLink = (t) => `<a class="press-link" href="${t.path}press/">${esc(t.press.link)}</a>`;

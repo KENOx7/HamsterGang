@@ -1,0 +1,31 @@
+<!doctype html><meta charset="utf-8"><title>Stills</title><style>body{margin:0;background:transparent}canvas{display:block}</style>
+<canvas id="c"></canvas>
+<script type="module">
+import * as THREE from 'three';
+import { portraitCamera, portraitScene, FRAME } from '/src/lineup.js';
+import { createRenderer } from '/src/util3d.js';
+// Draws the still pictures of the hamsters. Run `npm run dev`, open /scripts/stills.html and call
+// portrait('mint', 'mint', 2) or heroLogo() in the console: each returns a PNG data URL.
+const canvas = document.getElementById('c');
+const renderer = createRenderer(canvas);
+window.portrait = (name, job, scale = 1, look = { x: 0, y: 0 }) => {
+  renderer.setPixelRatio(1); renderer.setSize(FRAME.w * scale, FRAME.h * scale);
+  const { scene, hamster } = portraitScene(renderer, name, job);
+  for (let i = 0; i < 90; i++) hamster.update(1 / 60, 0, look);
+  renderer.render(scene, portraitCamera());
+  return canvas.toDataURL('image/png');
+};
+// The logo as hero.js draws it before anything moves, cropped to 1300 x 860 logo units around its centre.
+window.heroLogo = async (width = 1300) => {
+  const { createHero } = await import('/src/hero.js');
+  const c = document.createElement('canvas'); c.style.cssText = 'width:1700px;height:1150px'; document.body.append(c);
+  const hero = createHero(c, { still: true });
+  hero.frame(1e-4, 0);
+  const k = hero.pixelsPerUnit() * c.width / c.clientWidth, w = 1300 * k, h = 860 * k, cy = c.height / 2 + hero.headroom / 2 * c.width / c.clientWidth;
+  const out = document.createElement('canvas'); out.width = width; out.height = Math.round(width * 860 / 1300);
+  const ctx = out.getContext('2d'); ctx.imageSmoothingQuality = 'high';
+  ctx.drawImage(c, c.width / 2 - w / 2, cy - h / 2, w, h, 0, 0, out.width, out.height);
+  return out.toDataURL('image/png');
+};
+window.ready = true;
+</script>

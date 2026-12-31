@@ -1,11 +1,11 @@
-import { layout, foot, scenery, esc } from './layout.mjs';
+import { layout, pit, scenery, esc } from './layout.mjs';
 
 /** Every game gets a hero, its own optional sections (src/games/<slug>/sections.mjs) and screenshots. */
 export function renderGame(t, all, config, g, sections) {
   const s = g[t.lang];
   return layout({
     t, all, config, sub: g.slug + '/', title: s.title, description: s.summary, image: g.ogImage, preload: g.logo.src,
-    entry: sections ? `/src/games/${g.slug}/main.js` : '/src/common.js',
+    entry: sections ? `/src/games/${g.slug}/main.js` : '/src/footer.js',
     links: [...(sections?.links(s) ?? []), ['#shots', s.navShots], ...(sections?.linksAfter?.(s) ?? [])],
     strings: { lang: t.lang, path: `${t.path}${g.slug}/`, ...s, press: undefined },
     body: `<main id="main">
@@ -27,6 +27,6 @@ ${sections?.before(s, esc) ?? ''}
 </section>
 ${sections?.after(s, esc) ?? ''}
 </main>
-${foot(t, all, config, g.slug + '/', t.path + '#games', t.backToStudio)}`,
+${pit(t, all, config, g.slug + '/', [t.path + '#games', t.backToStudio])}`,
   });
 }

@@ -19,7 +19,10 @@ npm run build    # dist/ qovluğuna yığır
 | `src/i18n/*.json` | Studiya səhifəsinin mətnləri |
 | `src/games/<oyun>/` | Bir oyunun mətnləri, şəkilləri və özünə aid hissələri |
 | `src/hero.js`, `src/hamster3d.js` | `src/logo.svg`-dən qurulan 3D loqo və hamsterlər |
-| `src/pit.js` | Tutub atmaq olan hamsterlər |
+| `src/crew.js` | Bütöv 3D hamster: hamısında eyni bədən və qulaq, əllərindəki əşyalar |
+| `src/lineup.js`, `src/box.js`, `src/wheel.js` | Komanda otağı, "növbəti oyun" qutusu, jam bölməsindəki çarx |
+| `src/pit.js`, `src/footer.js` | Bütün səhifələrin footer-i: tutub atmaq olan hamsterlər |
+| `scripts/stills.html` | 3D hamsterlərin və loqonun şəkillərini (`dev-*`, `gang-*`, `hero-logo`) yenidən çəkir. Hamsterləri dəyişəndən sonra lazımdır. |
 | `scripts/templates/` | Səhifə şablonları |
 
 ## Yeni oyun əlavə etmək

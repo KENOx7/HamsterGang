@@ -24,11 +24,32 @@ export function createRenderer(canvas) {
   return renderer;
 }
 
+const environments = new WeakMap();
 export function studioEnvironment(renderer) {
+  if (environments.has(renderer)) return environments.get(renderer);
   const pmrem = new THREE.PMREMGenerator(renderer);
   const texture = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
   pmrem.dispose();
+  environments.set(renderer, texture);
   return texture;
+}
+
+/** The warm key light and violet rim every scene shares. */
+export function lightRig(scene, renderer, { shadow = 0, size = 600 } = {}) {
+  scene.environment = studioEnvironment(renderer);
+  scene.environmentIntensity = 0.42;
+  const key = new THREE.DirectionalLight(0xfff1d8, 1.75);
+  key.position.set(-500, 900, 1100);
+  if (shadow) {
+    key.castShadow = true;
+    key.shadow.mapSize.set(shadow, shadow);
+    Object.assign(key.shadow.camera, { left: -size, right: size, top: size, bottom: -size, near: 100, far: 3000 });
+    key.shadow.bias = -0.0008; key.shadow.normalBias = 3; key.shadow.radius = 5;
+  }
+  const rim = new THREE.DirectionalLight(0xc58cff, 2.4);
+  rim.position.set(700, 300, -600);
+  scene.add(key, rim, new THREE.HemisphereLight(0xe7d5ff, 0x6b4a8c, 0.8));
+  return key;
 }
 
 /** Runs `frame(dt, time)` only while the element is on screen and the tab is visible. */

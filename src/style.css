@@ -36,7 +36,8 @@ section { position: relative; scroll-margin-top: 0; }
 .bar { position: fixed; z-index: 10; inset: clamp(0.6rem, 1.6vw, 1.2rem) var(--gutter) auto; display: flex; justify-content: space-between; gap: 0.6rem; pointer-events: none; transition: translate 260ms; }
 .bar.away:not(:focus-within) { translate: 0 calc(-100% - 2rem); }
 .bar nav { display: flex; pointer-events: auto; padding: 0.25rem; border-radius: 2rem; background: var(--ink); }
-.bar a, .langs a { padding: 0.45rem 0.85rem; border-radius: 2rem; color: #fff; font-size: 1rem; font-weight: 650; line-height: 1.3; text-decoration: none; }
+.bar-links { min-width: 0; }
+.bar a, .langs a { padding: 0.45rem 0.85rem; white-space: nowrap; border-radius: 2rem; color: #fff; font-size: 1rem; font-weight: 650; line-height: 1.3; text-decoration: none; }
 .bar-home { display: grid; place-items: center; padding: 0.1rem 0.3rem 0.1rem 0.5rem !important; }
 .bar-home img { width: 2rem; }
 .bar a:hover, .langs a:hover { color: var(--yellow); }
@@ -50,10 +51,13 @@ section { position: relative; scroll-margin-top: 0; }
 .skyline { left: 50%; width: max(108vw, 62rem); transform: translate(calc(-50% + var(--mx) * -18px), calc(var(--p) * 130px)); bottom: -1%; }
 .house { left: -9rem; height: 104%; width: auto; transform: translate(calc(var(--mx) * -46px), calc(var(--p) * -60px)); transform-origin: 0 100%; }
 .kiosk { right: -5rem; height: 82%; width: auto; transform: translate(calc(var(--mx) * -46px), calc(var(--p) * -60px)); }
-#hero-canvas { position: absolute; inset: 0 0 auto; width: 100%; height: 69%; touch-action: pan-y; opacity: 0; }
-.hero-ready #hero-canvas { opacity: 1; }
-.hero-fallback { position: absolute; top: 10%; left: 50%; width: min(80vw, 52rem); translate: -50%; }
-.hero-ready .hero-fallback { display: none; }
+#hero-canvas, .hero-stage { position: absolute; inset: 0 0 auto; width: 100%; height: 69%; }
+#hero-canvas { touch-action: pan-y; opacity: 0; }
+/* The still picture of the 3D logo stands exactly where hero.js will draw it: same fit, same 44px of headroom. */
+.hero-stage { container-type: size; --fit: 77.12cqw; }
+.hero-poster { position: absolute; left: 50%; top: calc(50% + 22px); width: min(var(--fit), (100cqh - 44px) * 1.4658); max-width: none; translate: -50% -50%; }
+.hero-ready #hero-canvas { opacity: 1; transition: opacity 160ms; }
+.hero-ready .hero-stage { visibility: hidden; transition: visibility 0s 200ms; }
 .hero-copy { position: absolute; inset: auto 0 0; padding: 5rem var(--gutter) clamp(1.6rem, 4vh, 3rem); display: grid; justify-items: center; gap: 0.7rem; text-align: center; pointer-events: none; background: linear-gradient(transparent, rgb(38 18 74 / 0.82) 55%); }
 .hero-copy > * { pointer-events: auto; }
 .hero-copy h1 { font-size: clamp(2.5rem, 1.6rem + 3vw, 4.3rem); }
@@ -62,7 +66,9 @@ section { position: relative; scroll-margin-top: 0; }
 .hero-poke { font-size: 1rem; }
 
 /* ---- game */
-.game { background: var(--night); color: #fff; overflow: hidden; }
+/* the tiled wall of the kiosk, lit by the grill */
+.game { color: #fff; overflow: hidden; background: radial-gradient(ellipse 46rem 34rem at 50% calc(100% - 24rem), #f3925f59, #0000 75%), linear-gradient(#17151f, #17151f00 26rem),
+  linear-gradient(#17151f 4px, #0000 0) 0 0 / 100% 3.6rem, repeating-linear-gradient(90deg, #17151f 0 4px, #0000 0 7.2rem) 0 0 / 14.4rem 7.2rem, #2a2538; }
 .awning { position: relative; z-index: 2; height: clamp(4.4rem, 8vw, 7rem); --w: clamp(4.4rem, 8vw, 7rem); margin-top: -4px;
   background: radial-gradient(circle at 50% 50%, #0000 0 0) , repeating-linear-gradient(90deg, var(--yellow) 0 var(--w), var(--paper) var(--w) calc(var(--w) * 2));
   -webkit-mask: radial-gradient(circle at 50% 0, #000 calc(var(--w) / 2 - 1px), #0000 calc(var(--w) / 2)) 0 50% / var(--w) 100% repeat-x, linear-gradient(#000 0 0) 0 0 / 100% 50% no-repeat;
@@ -124,22 +130,37 @@ section { position: relative; scroll-margin-top: 0; }
 .hours h3 { margin-block: 0.7rem 0.3rem; font-size: 1.3rem; font-weight: 800; line-height: 1.25; }
 .hours p { max-width: 22rem; }
 .hours li:last-child { color: #fff; }
+/* one skyline runs through all four hours, with the sun crossing over it */
+.hours { --n: 4; }
+.hours li { position: relative; z-index: 0; overflow: hidden; padding-bottom: calc(33vw + 1rem); }
+.hours li::after { content: ""; position: absolute; z-index: -1; inset: auto 0 0; height: 29vw; background: url("/img/city-skyline.webp") calc(var(--i) * -25vw) 100% / 100vw auto no-repeat; filter: var(--light); }
+.hours li::before { content: ""; position: absolute; z-index: -2; right: 12%; bottom: var(--sun); width: 7vw; aspect-ratio: 1; border-radius: 50%; background: var(--disc); }
+.hours li:nth-child(1) { --i: 0; --sun: 14vw; --disc: #fff3bd; --light: sepia(1) saturate(1.5) hue-rotate(-12deg) brightness(1.25); }
+.hours li:nth-child(2) { --i: 1; --sun: 23vw; --disc: #fff7cf; --light: sepia(0.9) saturate(0.9) brightness(1.45); }
+.hours li:nth-child(3) { --i: 2; --sun: 12vw; --disc: #ffd35c; --light: sepia(1) saturate(2.4) hue-rotate(-34deg) brightness(0.95); }
+.hours li:nth-child(4) { --i: 3; --sun: 24.5vw; --disc: #e9c4f2; --light: none; }
 
 /* ---- shots */
 .shots { padding-block: clamp(3.5rem, 7vw, 6rem); background: var(--yellow); border-top: var(--line); }
-.reel { display: flex; gap: clamp(1rem, 2.4vw, 2.2rem); margin-top: clamp(1.6rem, 3vw, 2.8rem); padding: 4px var(--gutter) 1.4rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter); scrollbar-color: var(--ink) transparent; }
+/* a strip of film: the holes scroll along with the frames */
+.reel { display: flex; gap: clamp(0.8rem, 1.6vw, 1.4rem); margin-top: clamp(1.6rem, 3vw, 2.8rem); padding: 3.4rem var(--gutter) 3rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter); scrollbar-color: var(--yellow) var(--ink); color: #fff;
+  background: linear-gradient(90deg, #0000 25%, var(--yellow) 0 75%, #0000 0) 0 1rem / 3.4rem 1.3rem repeat-x local, linear-gradient(90deg, #0000 25%, var(--yellow) 0 75%, #0000 0) 0 calc(100% - 1rem) / 3.4rem 1.3rem repeat-x local, var(--ink); }
 .reel figure { flex: 0 0 min(86vw, 62vw, 70rem); scroll-snap-align: start; }
-.reel img { width: 100%; border: var(--line); border-radius: 1.4rem; background: var(--night); }
+.reel img { width: 100%; border-radius: 0.9rem; background: var(--night); }
 .reel figcaption { margin-top: 0.8rem; font-weight: 650; }
 
 /* ---- studio */
 .studio { background: var(--mint); border-top: var(--line); overflow: hidden; }
+/* The team's room. The canvas lies behind the buttons and draws each hamster where its still picture stands. */
+.room { position: relative; isolation: isolate; border-top: var(--line); background: url("/img/room.webp") 50% 0 / max(100%, 58rem) auto no-repeat, url("/img/wall.webp") 50% 100% / 62rem; }
+#lineup-canvas { position: absolute; z-index: 1; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.lineup-ready .member img { opacity: 0; }
 .studio-copy { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: clamp(1.2rem, 4vw, 4rem); align-items: end; padding-block: clamp(3.5rem, 7vw, 6rem) clamp(2rem, 4vw, 3rem); }
 .studio-copy p { max-width: 36rem; }
 .studio-hint { margin-top: 0.9rem; font-weight: 750; }
-.lineup { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: auto auto; padding: clamp(6rem, 11vw, 9.5rem) max(var(--gutter), calc((100% - 82rem) / 2)) 0; border-top: var(--line); isolation: isolate; background: url("/img/wall.webp") 50% 100% / 62rem; }
+.lineup { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: auto auto; padding: clamp(16rem, 30vw, 32rem) max(var(--gutter), calc((100% - 82rem) / 2)) 0; }
 .crew { display: grid; grid-row: span 2; grid-template-rows: subgrid; row-gap: 0; }
-.member { position: relative; z-index: 1; align-self: end; padding: 0; border: 0; background: none; cursor: pointer; border-radius: 1.5rem; translate: 0 1rem; -webkit-tap-highlight-color: transparent; }
+.member { position: relative; z-index: 2; align-self: end; padding: 0; border: 0; background: none; cursor: pointer; border-radius: 1.5rem; translate: 0 1rem; -webkit-tap-highlight-color: transparent; }
 /* The plate is also the shelf the hamsters stand on, so its paint runs past both screen edges. */
 .plate { position: relative; display: flex; align-items: center; justify-content: center; gap: 0.9rem; padding: 2.4rem 0.8rem 1.7rem; color: #fff; }
 .plate::before { content: ""; position: absolute; z-index: -1; inset: 0 -100vw; border-top: var(--line); background: var(--dusk); }
@@ -157,7 +178,8 @@ section { position: relative; scroll-margin-top: 0; }
 .member[aria-expanded="true"] .bubble { transform: translateX(-50%); visibility: visible; transition-delay: 0s; }
 
 /* ---- recipe */
-.recipe { padding-block: clamp(3.5rem, 8vw, 7rem); background: var(--lilac); border-top: var(--line); }
+.recipe { padding-block: clamp(3.5rem, 8vw, 7rem); border-top: var(--line);
+  background: linear-gradient(90deg, #c07fce66 50%, #0000 0) 0 0 / 8rem 8rem, linear-gradient(#c07fce66 50%, #0000 0) 0 0 / 8rem 8rem, #e3b9ea; }
 .recipe-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(2rem, 6vw, 6rem); align-items: center; }
 .recipe-form { display: grid; gap: 1.3rem; }
 .recipe-form .food { background: #f0d9f5; }
@@ -171,7 +193,9 @@ legend { padding: 0; margin-bottom: 0.35rem; font-weight: 700; }
 #recipe-card { width: 100%; max-width: 30rem; justify-self: center; border: var(--line); border-radius: 1.6rem; rotate: 2deg; background: var(--dusk); }
 
 /* ---- studio page: games */
-.games { padding-block: clamp(3.5rem, 7vw, 6rem) clamp(4rem, 8vw, 7rem); background: var(--yellow); border-top: var(--line); }
+/* daylight over the Old City */
+.games { padding-block: clamp(3.5rem, 7vw, 6rem) clamp(11rem, 21vw, 19rem); border-top: var(--line);
+  background: url("/img/city-gold.webp") 50% 100% / max(100%, 58rem) auto no-repeat, radial-gradient(circle at 84% 13rem, #fff0b3 0 clamp(5rem, 9vw, 8rem), #0000 calc(clamp(5rem, 9vw, 8rem) + 1px)), linear-gradient(#fbd44f 30%, #fdbf57); }
 .games-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.2rem, 2.6vw, 2.4rem); margin-top: clamp(1.6rem, 3.4vw, 3rem); }
 .game-card a { display: grid; grid-template-rows: auto 1fr; height: 100%; border: var(--line); border-radius: 1.8rem; background: #fff; color: inherit; text-decoration: none; overflow: hidden; }
 .game-card-first { grid-column: span 2; }
@@ -184,12 +208,19 @@ legend { padding: 0; margin-bottom: 0.35rem; font-weight: 700; }
 .game-card-text .button { grid-area: 1 / 2 / 3 / 3; }
 .game-card:not(.game-card-first) .game-card-text { grid-template-columns: minmax(0, 1fr); align-content: start; }
 .game-card:not(.game-card-first) .button { grid-area: auto; justify-self: start; }
-.game-next { display: flex; flex-direction: column; justify-content: end; padding: clamp(1.2rem, 2vw, 1.8rem); border: 4px dashed var(--ink); border-radius: 1.8rem; }
-.game-next h3 { font: 400 clamp(1.6rem, 1.3rem + 1vw, 2.3rem)/1.05 var(--display); margin-bottom: 0.4rem; }
-.game-next-art { margin: auto; font: 400 clamp(8rem, 17vw, 16rem)/1 var(--display); color: var(--lilac); -webkit-text-stroke: 0.09em var(--ink); paint-order: stroke fill; }
+.game-next { display: flex; flex-direction: column; border: var(--line); border-radius: 1.8rem; background: #fff; overflow: hidden; }
+.game-next h3 { margin: clamp(1.1rem, 2vw, 1.7rem) clamp(1.1rem, 2vw, 1.7rem) 0.4rem; font: 400 clamp(1.6rem, 1.3rem + 1vw, 2.3rem)/1.05 var(--display); }
+.game-next p { margin: 0 clamp(1.1rem, 2vw, 1.7rem) clamp(1.1rem, 2vw, 1.7rem); }
+#box-canvas { flex: 1; width: 100%; height: 17rem; min-height: 17rem; border-bottom: var(--line); background: repeating-conic-gradient(from 6deg at 50% 78%, #5b3a96 0 15deg, #6a47a8 0 30deg); cursor: pointer; }
 
 /* ---- studio page: jam games */
+/* the desks of a night hackathon */
 .jams { padding-block: clamp(3.5rem, 7vw, 6rem) clamp(4rem, 8vw, 7rem); background: var(--dusk); color: #fff; border-top: var(--line); }
+#jams:has(.jams-top) { padding-bottom: clamp(15rem, 34vw, 32rem); background: url("/img/jam-desks.webp") 50% 100% / max(100%, 54rem) auto no-repeat, radial-gradient(ellipse 70% 26rem at 50% 100%, #8a5cc0, #0000), radial-gradient(circle, #ffffff66 1.6px, #0000 2.2px) 2rem 1rem / 23rem 17rem, radial-gradient(circle, #e9c4f27a 2.4px, #0000 3px) 11rem 7rem / 31rem 19rem, radial-gradient(circle, #ffffff40 1.4px, #0000 2px) 5rem 12rem / 13rem 11rem, linear-gradient(#2c1b57, var(--dusk) 60%); }
+.jams-top { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 1.2rem clamp(1.2rem, 4vw, 4rem); align-items: center; }
+.jams-top p { max-width: 34rem; margin-top: 1.2rem; }
+#wheel-canvas { width: 100%; height: clamp(20rem, 34vw, 31rem); margin-block: -1.5rem; cursor: pointer; }
+#wheel-canvas, #box-canvas { touch-action: manipulation; }
 .jams-head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 1.2rem clamp(1.2rem, 4vw, 4rem); align-items: end; }
 .jams-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(2.2rem, 5vw, 4.5rem) clamp(1.2rem, 2.6vw, 2.4rem); margin-block: clamp(2.4rem, 4vw, 3.6rem) clamp(2.2rem, 4vw, 3.4rem); }
 .jam-placed { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(1.2rem, 4vw, 4rem); align-items: center; }
@@ -218,6 +249,7 @@ legend { padding: 0; margin-bottom: 0.35rem; font-weight: 700; }
 .pit-copy h2 { margin-bottom: 0.8rem; }
 .pit-copy .button { margin-top: 1.4rem; }
 .pit-side { max-width: 20rem; }
+.pit-side > p:first-child { margin-bottom: 1.2rem; }
 #pit-canvas { width: 100%; height: clamp(26rem, 74vh, 46rem); margin-top: -6rem; touch-action: pan-y; }
 .contacts { margin-bottom: 1.2rem; }
 .contacts h2 { font-size: 2rem; }
@@ -255,11 +287,6 @@ legend { padding: 0; margin-bottom: 0.35rem; font-weight: 700; }
 .files-gang img { aspect-ratio: 1; object-fit: contain; padding: 6% 6% 0; background: #fff; }
 .press-use { max-width: 44rem; margin-top: clamp(2rem, 4vw, 3rem); font-weight: 650; }
 
-/* ---- game page footer */
-.foot { padding-block: clamp(3rem, 6vw, 5rem); background: var(--dusk); color: #fff; border-top: var(--line); }
-.footer-grid { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2rem; }
-.foot-home { display: grid; gap: 0.8rem; color: var(--yellow); font-weight: 700; }
-.foot-home img { width: min(70vw, 19rem); }
 .langs-footer { display: flex; margin: 0 0 0.6rem; }
 
 @media (max-width: 60rem) {
@@ -278,6 +305,10 @@ legend { padding: 0; margin-bottom: 0.35rem; font-weight: 700; }
   .hours li:nth-child(2) { background: #8fd6ee; }
   .hours li:nth-child(3) { background: #f3925f; }
   .hours li:nth-child(4) { background: var(--dusk); }
+  .hours li { padding-bottom: 38vw; }
+  .hours li::before { width: 12vw; }
+  .hours li::after { background-size: 100vw auto; background-position: calc(var(--i) * -50vw) 100%; }
+  .hours li:nth-child(n) { --sun: 21vw; }
   .recipe-grid, .studio-copy { grid-template-columns: minmax(0, 1fr); }
   .recipe-form .foods { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
@@ -287,28 +318,35 @@ legend { padding: 0; margin-bottom: 0.35rem; font-weight: 700; }
   .game-card-first { grid-column: auto; }
   .game-card-text { grid-template-columns: minmax(0, 1fr); }
   .game-card-text .button { grid-area: auto; justify-self: start; }
-  .game-next-art { font-size: 8rem; }
   .hero-game-logo { top: 12%; height: 42%; }
   #pit-canvas { margin-top: -2rem; height: 60vh; }
-  .bar-links a:not(.bar-home):nth-child(n+4) { display: none; }
-  .bar a { padding: 0.45rem 0.62rem; font-size: 0.94rem; }
+  .bar-links a:nth-child(n+4) { display: none; }
+  .bar { gap: 0.4rem; }
+  .bar nav { align-items: center; }
+  .bar a { padding: 0.45rem 0.6rem; font-size: 0.94rem; }
   .house { height: 62%; left: -7.5rem; }
   .kiosk { height: 60%; right: -8.5rem; }
   .moon { right: 12%; top: 11%; }
-  #hero-canvas { height: 66%; }
-  .hero-fallback { top: 20%; width: 92vw; }
+  #hero-canvas, .hero-stage { height: 66%; }
+  .hero-stage { --fit: 103.56cqw; }
   .reel figure { flex-basis: 86vw; }
-  .lineup { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: none; padding-top: 6rem; }
+  .lineup { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: none; padding-top: 16.5rem; }
   .crew:nth-child(n+3) .member { margin-top: 5.5rem; }
+  .jams-top { grid-template-columns: minmax(0, 1fr); }
+  #wheel-canvas { height: 20rem; margin-block: 0; }
   .plate { flex-direction: column; justify-content: start; gap: 0.5rem; padding-inline: 0.3rem; text-align: center; }
   .files-shots, .files-gang { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .files-logos { grid-template-columns: minmax(0, 1fr); }
-  .press-top img { max-width: 20rem; }
+  .press-top img { max-width: min(20rem, 100%); }
   .jams-head, .jams-list, .jam-placed, .press-split { grid-template-columns: minmax(0, 1fr); }
   .jam-placed { gap: 0; }
   .bubble { font-size: 1.05rem; padding: 0.55rem 0.8rem; }
 }
+@media (max-width: 23rem) {
+  .bar-links a:nth-child(n+3) { display: none; }
+}
 @media (max-width: 30rem) {
+  .hours li::after { background-position: 0 100%; }
   .hours { grid-template-columns: minmax(0, 1fr); }
   .hours li, .hours li:first-child { padding-inline: var(--gutter); }
   .hours li + li { border-left: 0; border-top: var(--line); }
