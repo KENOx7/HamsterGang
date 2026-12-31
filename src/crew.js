@@ -167,14 +167,14 @@ export function createHamster(name, job = name) {
     else if (j.tablet) arms[0].arm.rotation.set(Math.sin(t * 5.1) * 0.03, Math.sin(t * 3.7) * 0.05, 0);
   };
 
-  /** Legs and arms of a run; `stride` counts steps in radians. */
+  /** Legs and arms of a run; `stride` counts steps in radians. A lifted foot swings forward, a planted one is carried back. */
   const run = (stride, effort) => {
     feet.forEach((foot, i) => {
       const a = stride + i * Math.PI;
-      foot.position.set(foot.position.x, 27 + Math.max(0, Math.sin(a)) * 44 * effort, 34 + Math.cos(a) * 62 * effort);
-      foot.rotation.x = -Math.sin(a) * 0.5 * effort;
+      foot.position.set(foot.position.x, 27 + Math.max(0, Math.sin(a)) * 44 * effort, 34 - Math.cos(a) * 62 * effort);
+      foot.rotation.x = Math.cos(a) * 0.45 * effort; // lands toe up, pushes off heel up
     });
-    arms.forEach(({ arm }, i) => { arm.rotation.x = Math.sin(stride + (i ? 0 : Math.PI)) * 0.5 * effort; });
+    arms.forEach(({ arm }, i) => { arm.rotation.x = -Math.cos(stride + i * Math.PI) * 0.5 * effort; });
     torso.position.y = Math.abs(Math.sin(stride)) * 16 * effort;
     torso.rotation.x = 0.14 * effort;
   };

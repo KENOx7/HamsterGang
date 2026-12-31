@@ -57,7 +57,7 @@ export function createWheel(canvas) {
     if (loop < 1) loop = Math.min(1, loop + dt / 0.95);
     pivot.rotation.z = -Math.PI * 2 * (loop < 0.5 ? 2 * loop * loop : 1 - 2 * (1 - loop) ** 2);
     runner.update(dt, now, { x: -0.75, y: 0.05 });
-    runner.run(stride, reducedMotion ? 0.4 : Math.min(1, 0.55 + speed * 0.07));
+    runner.run(stride, reducedMotion ? 0.4 : Math.min(1, 0.75 + speed * 0.05));
     renderer.render(scene, camera);
   });
 }
