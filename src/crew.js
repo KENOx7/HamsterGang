@@ -15,7 +15,6 @@ const JOBS = {
   lilac: { hands: [[-94, 138, 142], [94, 138, 142]], elbows: [[-128, 140, 70], [128, 140, 70]], controller: true },
   black: { hands: [[-86, 186, 132], [100, 118, 172]], elbows: [[-130, 146, 70], [126, 136, 82]], tablet: true, beret: true, hoodie: true },
   idle: { hands: [[-56, 130, 112], [56, 130, 112]], elbows: [[-118, 136, 56], [118, 136, 56]] },
-  chef: { hands: [[-56, 130, 112], [56, 130, 112]], elbows: [[-118, 136, 56], [118, 136, 56]], hat: true },
   run: { hands: [[-104, 156, 96], [104, 156, 96]], elbows: [[-124, 138, 40], [124, 138, 40]] },
 };
 
@@ -131,12 +130,6 @@ export function createHamster(name, job = name) {
     beret.add(solid(new THREE.SphereGeometry(1, 32, 20).scale(60, 25, 52), felt), solid(new THREE.CapsuleGeometry(6, 16, 5, 12).rotateZ(-0.35).translate(4, 30, 0), felt, 5));
     beret.position.set(0, 146, 26); beret.rotation.set(0.3, 0, -0.14);
     neck.add(beret);
-  }
-  if (j.hat) {
-    const hat = new THREE.Group(), cloth = matte(0xffffff);
-    hat.add(solid(new THREE.CylinderGeometry(52, 46, 52, 32).translate(0, 14, 0), cloth), ...[[-38, 60, 0, 34], [38, 60, 0, 34], [0, 78, 0, 42], [0, 58, 24, 34]].map(([x, y, z, r]) => solid(new THREE.SphereGeometry(r, 24, 18).translate(x, y, z), cloth)));
-    hat.position.set(0, 134, 14); hat.rotation.set(0.12, 0, -0.08); hat.scale.setScalar(0.8);
-    neck.add(hat);
   }
   if (j.headphones) {
     neck.add(solid(new THREE.TorusGeometry(157, 10, 14, 60, Math.PI).translate(0, 0, -34), dark));
